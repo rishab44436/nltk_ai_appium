@@ -1,0 +1,9 @@
+# Onboarding Suite
+# Handle splash screen on app launch
+
+@background
+reinstall the app
+launch the app
+
+@test Skip splash screen @smoke
+tap on "Lewati"
